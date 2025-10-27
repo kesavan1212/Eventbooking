@@ -1,0 +1,85 @@
+/* 🌟 Stylish Booking Page */
+.page {
+  font-family: "Poppins", sans-serif;
+  padding: 50px 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  text-align: center;
+}
+
+/* Header */
+.page h2 {
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #eec798, #e6be10);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 1px;
+  animation: fadeIn 1s ease;
+}
+
+/* Message when no bookings */
+.page p {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 20px;
+  animation: fadeIn 1s ease;
+}
+
+/* Booked Event Cards */
+.booked-card {
+  background: rgba(203, 237, 11, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  margin: 20px auto;
+  padding: 25px;
+  max-width: 420px;
+  text-align: left;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.booked-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Title and date */
+.booked-card h3 {
+  font-size: 1.4rem;
+  color: #edc663;
+  margin-bottom: 8px;
+}
+
+.booked-card p {
+  color: #ed7f7f;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+/* Cancel Button */
+.booked-card button {
+  background: linear-gradient(90deg, #ff5f6d, #ffc371);
+  border: none;
+  color: #eeeded;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.booked-card button:hover {
+  background: linear-gradient(90deg, #cc7b8b, #ffb347);
+  box-shadow: 0 0 12px rgba(255, 136, 136, 0.7);
+  transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
